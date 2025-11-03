@@ -1,0 +1,36 @@
+# Podcast Data Preset Configuration
+#
+# Optimized for analyzing podcast listening habits.
+# Focuses on podcast-specific fields and excludes music-related fields.
+
+# Field renaming for podcast-focused analysis
+field_mappings:
+  ts: timestamp
+  ms_played: duration_ms
+  conn_country: country
+  episode_name: episode_title
+  episode_show_name: show_name
+  spotify_episode_uri: episode_uri
+
+# Exclude music-related and privacy fields
+excluded_fields:
+  - ip_addr
+  - user_agent_decrypted
+  - offline_timestamp
+  - master_metadata_track_name      # Not relevant for podcasts
+  - master_metadata_album_artist_name
+  - master_metadata_album_album_name
+  - spotify_track_uri
+
+# Podcast-focused processors
+processors:
+  - extract_date_components   # When do you listen to podcasts?
+  - convert_duration          # How long are episodes?
+  - categorize_listen_type    # Filter for podcast content
+  - flag_skip_behavior        # Do you skip through episodes?
+
+# Date filtering
+date_filter:
+  start_year: 2020
+  end_year: 2025
+

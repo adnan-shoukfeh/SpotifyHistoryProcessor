@@ -1,0 +1,8 @@
+ts,platform,ms_played,conn_country,ip_addr,master_metadata_track_name,master_metadata_album_artist_name,master_metadata_album_album_name,spotify_track_uri,episode_name,episode_show_name,spotify_episode_uri,audiobook_title,audiobook_uri,audiobook_chapter_uri,audiobook_chapter_title,reason_start,reason_end,shuffle,skipped,offline,offline_timestamp,incognito_mode
+2025-09-29T18:51:55Z,cast,229976,US,71.227.74.65,Step On Me,The Cardigans,First Band On The Moon,spotify:track:6ZaiqbV2GfUtrUlhsu58fN,,,,,,,,trackdone,trackdone,True,False,False,1759171684.0,False
+2025-09-29T18:58:00Z,cast,251275,US,71.227.74.65,Motion Sickness,Phoebe Bridgers,Stranger in the Alps,spotify:track:5xo8RrjJ9CVNrtRg2S3B1R,,,,,,,,fwdbtn,trackdone,True,False,False,1759172027.0,False
+2025-09-29T19:02:10Z,cast,248642,US,71.227.74.65,White Ferrari,Frank Ocean,Blonde,spotify:track:2LMkwUfqC6S6s6qDVlEuzV,,,,,,,,trackdone,trackdone,True,False,False,1759172280.0,False
+2025-09-29T19:05:46Z,cast,214399,US,71.227.74.65,Sunsetz,Cigarettes After Sex,Cigarettes After Sex,spotify:track:0yuAWlxq59xT3agQ965OxE,,,,,,,,trackdone,trackdone,True,False,False,1759172530.0,False
+2025-09-29T19:10:14Z,cast,267839,US,71.227.74.65,Chasing Cars,Snow Patrol,Eyes Open,spotify:track:5hnyJvgoWiQUYZttV4wXy6,,,,,,,,trackdone,trackdone,True,False,False,1759172746.0,False
+2025-09-29T19:14:09Z,cast,228418,US,71.227.74.65,All I Need,Radiohead,In Rainbows,spotify:track:5Qv2Nby1xTr9pQyjkrc94J,,,,,,,,trackdone,trackdone,True,False,False,1759173014.0,False
+2025-09-29T19:17:33Z,cast,203383,US,71.227.74.65,Empty Stage,The Violet Sunsets,Quarter Life Crisis,spotify:track:6JxY5A85MOcKmGahPRCqKA,,,,,,,,trackdone,trackdone,True,False,False,1759173249.0,False

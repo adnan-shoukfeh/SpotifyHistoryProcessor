@@ -1,0 +1,25 @@
+# Minimal Preset Configuration
+#
+# Minimal transformation - just basic field renaming and privacy exclusions.
+# No computed fields or additional processors.
+# Useful as a starting point for custom configurations.
+
+# Basic field renaming for readability
+field_mappings:
+  ts: timestamp
+  ms_played: duration_ms
+  conn_country: country
+
+# Only exclude obviously sensitive data
+excluded_fields:
+  - ip_addr
+  - user_agent_decrypted
+
+# No processors - keep data as-is
+processors: []
+
+# Date filtering (optional)
+date_filter:
+  start_year: 2020
+  end_year: 2025
+

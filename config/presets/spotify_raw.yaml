@@ -1,0 +1,37 @@
+# Spotify Raw Data Preset Configuration
+# 
+# This is the default preset for processing Spotify Extended Streaming History data.
+# It renames verbose field names, excludes privacy-sensitive data, and applies
+# useful transformations.
+
+# Field renaming mappings (old_name: new_name)
+field_mappings:
+  ts: timestamp
+  ms_played: duration_ms
+  conn_country: country
+  master_metadata_track_name: track_name
+  master_metadata_album_artist_name: artist_name
+  master_metadata_album_album_name: album_name
+  spotify_track_uri: track_uri
+  spotify_episode_uri: episode_uri
+
+# Fields to exclude from output (privacy and redundancy)
+excluded_fields:
+  - ip_addr                 # Privacy: IP address
+  - user_agent_decrypted    # Generally not needed
+  - offline_timestamp       # Often redundant with ts
+  # - incognito_mode        # Uncomment to exclude
+
+# Processors to apply (in order)
+# These add computed fields to each record
+processors:
+  - extract_date_components   # Adds: year, month, day, hour, day_of_week, date
+  - convert_duration          # Adds: duration_seconds, duration_minutes
+  - categorize_listen_type    # Adds: content_type (music/podcast/audiobook)
+  - flag_skip_behavior        # Adds: skipped_forward, skipped_back, completed_track
+
+# Date filtering (for merge operations)
+date_filter:
+  start_year: 2020
+  end_year: 2025
+
